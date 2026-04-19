@@ -230,22 +230,3 @@ class _MoveMetaPill extends StatelessWidget {
     );
   }
 }
-
-class _SectionTitle extends StatelessWidget {
-  const _SectionTitle({required this.title});
-
-  final String title;
-
-  @override
-  Widget build(BuildContext context) {
-    return Text(
-      title,
-      style: const TextStyle(
-        fontFamily: 'LXGWWenKaiMonoTC',
-        color: Color(0xFFFFCB05),
-        fontSize: 17,
-        fontWeight: FontWeight.w800,
-      ),
-    );
-  }
-}

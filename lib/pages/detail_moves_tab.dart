@@ -23,7 +23,6 @@ class DetailMovesTab extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const _SectionTitle(title: '招式大全'),
             const SizedBox(height: 10),
             if (moves.isEmpty)
               const Text('暫無招式資料', style: TextStyle(color: Colors.white60))

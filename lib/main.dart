@@ -3,8 +3,12 @@ import 'package:flutter/services.dart';
 import 'pages/pokedex_page.dart';
 import 'pages/evolution_page.dart';
 import 'pages/type_page.dart';
+import 'services/bgm_service.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await BgmService.instance.initAndPlay(); // 背景音樂
+
   runApp(const MainApp());
 }
 

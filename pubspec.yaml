@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  audioplayers: ^6.1.0
 
 dev_dependencies:
   flutter_test:
@@ -21,6 +22,7 @@ flutter:
     - assets/attr/
     - assets/images/
     - assets/fonts/
+    - assets/music/
   fonts:
     - family: Sekuya
       fonts:

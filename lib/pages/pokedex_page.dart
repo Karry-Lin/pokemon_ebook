@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../data/pokemon_summary_data.dart';
 import '../models/pokedex_form_filter.dart';
 import '../models/pokemon_summary.dart';
+import 'pokemon_detail_page.dart';
 import '../utils/type_icon.dart';
 
 class PokedexPage extends StatefulWidget {
@@ -127,9 +128,12 @@ class _PokedexPageState extends State<PokedexPage> {
                   child: InkWell(
                     borderRadius: BorderRadius.circular(20),
                     onTap: () {
-                      ScaffoldMessenger.of(
+                      Navigator.push(
                         context,
-                      ).showSnackBar(SnackBar(content: Text('點擊：${p.zhName}')));
+                        MaterialPageRoute(
+                          builder: (_) => PokemonDetailPage(summary: p),
+                        ),
+                      );
                     },
                     child: Padding(
                       padding: const EdgeInsets.all(10),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../data/pokemon_summary_data.dart';
 import '../models/pokemon_summary.dart';
+import 'pokemon_detail_page.dart';
 import '../utils/type_icon.dart';
 
 class EvolutionPage extends StatelessWidget {
@@ -95,8 +96,11 @@ class EvolutionPage extends StatelessWidget {
                     _EvolutionNodeCard(
                       pokemon: chain[i],
                       onTap: () {
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(content: Text('點擊：${chain[i].zhName}')),
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => PokemonDetailPage(summary: chain[i]),
+                          ),
                         );
                       },
                     ),
@@ -133,8 +137,11 @@ class EvolutionPage extends StatelessWidget {
                       _EvolutionNodeCard(
                         pokemon: extra[i],
                         onTap: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(content: Text('點擊：${extra[i].zhName}')),
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) => PokemonDetailPage(summary: extra[i]),
+                            ),
                           );
                         },
                       ),

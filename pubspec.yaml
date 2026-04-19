@@ -1,0 +1,38 @@
+name: pokemon_ebook
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/attr/
+    - assets/images/
+    - assets/fonts/
+  fonts:
+    - family: Sekuya
+      fonts:
+        - asset: assets/fonts/Sekuya-Regular.ttf
+    - family: LexendDeca
+      fonts:
+        - asset: assets/fonts/LexendDeca-VariableFont_wght.ttf
+    - family: LXGWWenKaiMonoTC
+      fonts:
+        - asset: assets/fonts/LXGWWenKaiMonoTC-Light.ttf
+          weight: 300
+        - asset: assets/fonts/LXGWWenKaiMonoTC-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/LXGWWenKaiMonoTC-Bold.ttf
+          weight: 700

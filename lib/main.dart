@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'pages/pokedex_page.dart';
 import 'pages/evolution_page.dart';
+import 'pages/type_page.dart';
 
 void main() {
   runApp(const MainApp());
@@ -42,7 +43,7 @@ class HomePage extends StatelessWidget {
         ),
       ),
       child: DefaultTabController(
-        length: 2,
+        length: 3,
         child: Scaffold(
           backgroundColor: Colors.transparent,
           appBar: AppBar(
@@ -95,12 +96,15 @@ class HomePage extends StatelessWidget {
                   tabs: const [
                     Tab(text: '圖鑑總覽'),
                     Tab(text: '進化圖譜'),
+                    Tab(text: '屬性相剋'),
                   ],
                 ),
               ),
             ),
           ),
-          body: const TabBarView(children: [PokedexPage(), EvolutionPage()]),
+          body: const TabBarView(
+            children: [PokedexPage(), EvolutionPage(), TypePage()],
+          ),
         ),
       ),
     );
